@@ -14,3 +14,4 @@ wheels/
 !public/
 !public/**
 !.gitignore
+!LICENSE
